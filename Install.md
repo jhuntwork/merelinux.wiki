@@ -76,7 +76,7 @@ The rest of the commands will be done _inside_ our newly installed system. We ca
 chroot /mnt /bin/bash --login
 </pre>
  
-Now we need to edit the /etc/fstab file to look like below. 
+Now we need to edit the _**/etc/fstab**_ file to look like below. 
 <pre>
 # filesystem    mount-point    fs-type    options         dump    fsck-order
 /dev/sda1       /boot          ext4       defaults        1       2
@@ -88,7 +88,7 @@ devpts          /dev/pts       devpts     gid=4,mode=620  0       0
 tmpfs           /var/run       tmpfs      defaults        0       0
 </pre>
 
-Create the /etc/shadow and /etc/gshadow files by doing:
+Create the _**/etc/shadow**_ and _**/etc/gshadow**_ files by doing:
 <pre>
 pwconv
 grpconv
@@ -110,8 +110,7 @@ Set the local timezone:
 cp /usr/share/zoneinfo/America/New_York /etc/localtime
 </pre>
 
-Set up the eth0 interface with DHCP 
-Edit /etc/network/ifconfig.eth0 to look like
+Set up the eth0 interface with DHCP. Edit _**/etc/network/ifconfig.eth0**_ to look like:
 <pre>
 ONBOOT=yes
 SERVICE=dhclient
@@ -131,7 +130,7 @@ BROADCAST=192.168.1.255
 GATEWAY=192.168.1.1
 </pre>
 
-If you choose static, you'll also need to edit your DNS in the /etc/resolv.conf file:
+If you choose static, you'll also need to edit your DNS in the _**/etc/resolv.conf**_ file:
 <pre>
 nameserver 8.8.8.8
 nameserver 4.2.2.2
