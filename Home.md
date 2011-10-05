@@ -5,11 +5,9 @@
 LightCube OS is a lightweight, console-only GNU/Linux distribution with the primary goal of providing a stable and robust web application server. Some of its secondary goals are:
 
 ### Vanilla Configurability
-
 It aims to provide default configurability for all packages, meaning that it does not introduce a new configuration system for packages on top of the basic configuration methods upstream software developers provide. In this way, configuration matches documentation provided by upstream developers and there is not a new system for configuration end-users must learn and employ.
 
 ### Standards Compliant
-
 LightCube OS will aim to meet documented standards such as the [Filesystem Hierarchy Standard](http://www.pathname.com/fhs/) and [The Linux Standard Base](http://www.linuxfoundation.org/collaborate/workgroups/lsb). In addition, it will also aim to comply with  GNU's [Guidelines for Free System Distributions](http://www.gnu.org/philosophy/free-system-distribution-guidelines.html)
 
 The above standards and guidelines are targets. LightCube OS will aim to meet them as much as possible, although that will be an ongoing task and it may take some time to fully reach.
