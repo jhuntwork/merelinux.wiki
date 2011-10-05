@@ -1,12 +1,12 @@
 # Installing LightCube OS
 
-## Boot from the Live CD
+## Boot From the Live CD
 
 Grab the iso from here: http://dev.lightcube.us/pub/LightCubeOS/testing/lightcubecd-4.iso
 
 Burn it, boot from it and follow the rest of the instructions on this page.
 
-## Partition setup
+## Partition Setup
 
 The following commands use sda as the disk, you should use whatever device is appropriate for your hardware.
 
@@ -29,7 +29,7 @@ mkswap /dev/sda2
 mkfs.xfs /dev/sda3
 </pre>
 
-## Prepare the install environment
+## Prepare the Install Environment
 
 Mount all necessary partitions
 <pre>
@@ -42,7 +42,7 @@ mount -t proc proc /mnt/proc
 mount -t sysfs sysfs /mnt/sys
 </pre>
 
-## Install Base System
+## Install the Base System
 
 First, be sure you are pointing at the right repository. The 'stable' version isn't quite stable yet, so for now, use 'testing'
 <pre>
@@ -64,7 +64,12 @@ Move the rpm db logs to their proper location
 mv /mnt/var/lib/rpm/log.* /mnt/var/lib/rpm/log/
 </pre>
 
-## Configure System
+And make sure the final system will also use the testing repository:
+<pre>
+cp /usr/lib/smart/distro.py /mnt/usr/lib/smart/
+</pre>
+
+## Configure the System
 
 The rest of the commands will be done _inside_ our newly installed system. We can accomplish that by performing a Change Root command:
 <pre>
@@ -126,8 +131,20 @@ BROADCAST=192.168.1.255
 GATEWAY=192.168.1.1
 </pre>
 
+If you choose static, you'll also need to edit your DNS in the /etc/resolv.conf file:
+<pre>
+nameserver 8.8.8.8
+nameserver 4.2.2.2
+</pre>
+
 Set up the boot loader:
 <pre>
 grub-install /dev/sda
 grub-mkconfig -o /boot/grub/grub.cfg
+</pre>
+
+That's it! Now you should be able to unmount the attached partitions and reboot
+<pre>
+umount /mnt/{proc,sys,dev,boot,}
+reboot
 </pre>
