@@ -1,5 +1,7 @@
 # About LightCube OS
 
+## Goals
+
 LightCube OS is a lightweight, console-only GNU/Linux distribution with the primary goal of providing a stable and robust web application server. Some of its secondary goals are:
 
 ### Vanilla Configurability
