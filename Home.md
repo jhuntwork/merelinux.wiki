@@ -12,7 +12,7 @@ The above standards and guidelines are targets. LightCube OS will aim to meet th
 
 ## Installation
 
-Currently the installation is done manually (mostly). See the "insert link here page" for more details. 
+Currently the installation is done manually (mostly). See the [Install page](https://github.com/jhuntwork/LightCube-OS/wiki/Install) for more details. 
 
 Work is underway to produce an installation application which will guide the user through an install, wizard-like. Automation of this process is also planned, something akin to anaconda (kickstart). 
 
