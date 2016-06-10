@@ -1,4 +1,0 @@
-# Mere Linux
-
-## Goals
-
