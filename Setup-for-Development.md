@@ -11,7 +11,7 @@ Grab the pacman static binary and extract it:
 ```
 mkdir /tmp/pacman
 cd /tmp/pacman
-curl -L http://104.196.62.100/stable/pacman-4.2.1-2-x86_64.pkg.tar.xz | tar -xJf -
+curl -L http://repo.merelinux.org/stable/pacman-4.2.1-3-x86_64.pkg.tar.xz | tar -xJf -
 ```
 Prepare pacman and install a base suite of packages useful for building:
 ```
