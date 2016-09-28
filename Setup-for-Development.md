@@ -1,5 +1,7 @@
 # Setup for Development
 
+Note: *Run the following commands on an existing Linux system*
+
 Create a separate file system:
 ```shell
 dd if=/dev/zero of=disk.img bs=1 count=1 seek=100G
