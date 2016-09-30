@@ -111,7 +111,7 @@ Unmount the image and deactivate the loopback device:
 umount ${ROOT}
 losetup -d $lodev
 ```
-At this point, you have a 5Gb raw disk image containing a minimal, but fully functional Mere Linux system. To do something with it, you will likely need to transfer it over the network. If that is the case, you will likely want to compress it first:
+At this point, you have a 5Gb raw disk image containing a minimal, but fully functional Mere Linux system. To do something with it, you will likely need to transfer it over the network. If that is the case, you will no doubt want to compress it first:
 ```shell
 xz $IMG
 ```
