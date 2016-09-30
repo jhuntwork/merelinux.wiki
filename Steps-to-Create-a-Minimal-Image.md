@@ -129,8 +129,8 @@ VBoxManage convertdd meredisk.img meredisk.vdi --format VDI
 Now create a virtual machine as you might otherwise do through the VirtualBox interface. The default, lowest settings should well suffice for running a functional server. When adding a disk, just choose the existing `meredisk.vdi` image created above.
 
 Before launching the machine, you will need to change at least two settings under Settings->Network->Adapter 1->Advanced:
-1. Change the 'Adapter Type' to 'Paravirtualized Network (virtio-net)'
-2. If you are using a 'NAT' interface, add a Port Forwarding rule for ssh. Simply add a port number for the host, like '10220' and port '22' for the Guest. Then when connecting via ssh you can do `ssh root@localhost -p 10220`
+  1. Change the 'Adapter Type' to 'Paravirtualized Network (virtio-net)'
+  2. If you are using a 'NAT' interface, add a Port Forwarding rule for ssh. Simply add a port number for the host, like '10220' and port '22' for the Guest. Then when connecting via ssh you can do `ssh root@localhost -p 10220`
 
 # Explore!
 That should be enough to launch the image and explore what Mere Linux can do. Perhaps you'd be interested in setting up a lightweight web service and want packages like `nginx` to serve it. While the repository isn't completely fleshed out yet, there are a number of things already present. Run `pacman -Sl` to list all available packages, `pacman -Si` to show more info about them, and `pacman -Sy [packagename]` to install one.
