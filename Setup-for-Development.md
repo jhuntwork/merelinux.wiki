@@ -1,6 +1,6 @@
 # Setup for Development
 
-Note: *Run the following commands on an existing Linux system*
+Note: *This page is outdated and will be updated very soon*
 
 Create a separate file system:
 ```shell
