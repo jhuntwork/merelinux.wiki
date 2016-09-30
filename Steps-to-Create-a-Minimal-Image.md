@@ -1,4 +1,4 @@
-These steps walk through the manual process of creating a very minimal Mere Linux image for use as a starting point. Because this involves running the static Mere Linux pacman binary, _a Linux system of some sort is required_ for running the following commands.
+These steps walk through the manual process of creating a very minimal Mere Linux image for use as a starting point. Because this involves running the static Mere Linux pacman binary, _**a Linux system of some sort is required**_ for running the following commands.
 
 # Setup an Environment
 
