@@ -31,7 +31,7 @@ The last command above should have populated the `lodev` variable with the name 
 
 Now we are ready to partition and create a file system:
 ```shell
-parted -s -s $lodev mklabel msdos
+parted -s $lodev mklabel msdos
 parted -a optimal -s $lodev mkpart primary 0% 100%
 parted -s $lodev set 1 boot on
 lopart="${lodev}p1"
