@@ -128,7 +128,7 @@ VBoxManage convertdd meredisk.img meredisk.vdi --format VDI
 ```
 Now create a virtual machine as you might otherwise do through the VirtualBox interface. The default, lowest settings should well suffice for running a functional server. When adding a disk, just choose the existing `meredisk.vdi` image created above.
 
-Before launching the machine, you will need to change at least two settings under Settings->Network->Adapter 1->Advanced:
+Before launching the machine, you will need to change at least two settings under _Settings->Network->Adapter 1->Advanced_:
   1. Change the 'Adapter Type' to 'Paravirtualized Network (virtio-net)'
   2. If you are using a 'NAT' interface, add a Port Forwarding rule for ssh. Simply add a port number for the host, like '10220' and port '22' for the Guest. Then when connecting via ssh you can do `ssh root@localhost -p 10220`
 
