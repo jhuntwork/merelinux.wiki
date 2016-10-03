@@ -105,6 +105,12 @@ iface lo inet loopback
 iface eth0 inet dhcp
 EOF
 ```
+Add a basic hosts file:
+```shell
+cat >${ROOT}/etc/hosts
+127.0.0.1 localhost
+EOF
+```
 # Finalize the Image
 Unmount the image and deactivate the loopback device:
 ```shell
