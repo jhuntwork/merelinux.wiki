@@ -107,7 +107,7 @@ EOF
 ```
 Add a basic hosts file:
 ```shell
-cat >${ROOT}/etc/hosts
+cat >${ROOT}/etc/hosts <<EOF
 127.0.0.1 localhost
 EOF
 ```
