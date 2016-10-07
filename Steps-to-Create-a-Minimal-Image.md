@@ -83,7 +83,6 @@ extlinux -i ${ROOT}/boot/extlinux
 Set up a default login screen:
 ```shell
 clear >${ROOT}/etc/issue
-
 cat >>${ROOT}/etc/issue <<EOF
 
  mere linux | \m \r
