@@ -1,7 +1,5 @@
 # Core Principles and Goals
-_"It's not the daily increase but daily decrease. Hack away at the unessential."_ &mdash; Bruce Lee
-
-That nicely describes one of our core values. Simplicity is a sign of good design and efficiency in purpose. Popular Linux distributions have a hard time keeping things simple these days. Often that's a result of attempting to cover every conceivable use case. Here, Mere Linux aims to provide a small, simple OS layer for the purpose of running a single stable web service or application. Below are some of the technical design patterns which feed and drive a small, simple operating system.
+Simplicity is a sign of good design and efficiency in purpose. Popular Linux distributions seem to have a hard time keeping things simple these days. Often that's a result of attempting to cover every conceivable use case. Here, Mere Linux aims to provide a small, simple OS layer for the purpose of running a single stable web service or application. Below are some of the technical design patterns which feed and drive a small, simple operating system.
 
 * [Microservices](https://en.wikipedia.org/wiki/Microservices)
 * [Continuous Delivery](https://en.wikipedia.org/wiki/Continuous_delivery)
